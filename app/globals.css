@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --toile: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 width=%27320%27 height=%27320%27 viewBox=%270 0 320 320%27> <rect width=%27320%27 height=%27320%27 fill=%27%23FFF8E8%27/> <g fill=%27none%27 stroke=%27%23C6A7A3%27 stroke-width=%271.2%27 opacity=%270.45%27> <path d=%27M40 60c30-30 70-30 100 0s70 30 100 0%27 /> <path d=%27M40 260c30-30 70-30 100 0s70 30 100 0%27 /> <path d=%27M60 40c-30 30-30 70 0 100s30 70 0 100%27 /> <path d=%27M260 40c-30 30-30 70 0 100s30 70 0 100%27 /> <circle cx=%27160%27 cy=%27160%27 r=%2738%27/> <circle cx=%27160%27 cy=%27160%27 r=%2774%27/> <path d=%27M120 150c10-20 30-30 40-30s30 10 40 30%27 /> <path d=%27M120 170c10 20 30 30 40 30s30-10 40-30%27 /> </g> <g fill=%27%23C6A7A3%27 opacity=%270.18%27> <path d=%27M160 86c10 12 18 22 18 36 0 16-8 26-18 38-10-12-18-22-18-38 0-14 8-24 18-36z%27/> <path d=%27M160 234c10-12 18-22 18-36 0-16-8-26-18-38-10 12-18 22-18 38 0 14 8 24 18 36z%27/> </g> </svg>");
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  color: #241A1A;
+  background-image: var(--toile);
+  background-repeat: repeat;
+}
